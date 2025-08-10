@@ -98,12 +98,11 @@ export default function Home() {
             </p>
              <div className="mt-8">
                <Image
-                src="https://placehold.co/1200x600.png"
+                src="https://umwvwdiphmjchbwagtlc.supabase.co/storage/v1/object/public/site-logos/AI%20Content%20Creation%20in%20Neon%20Swirls.png"
                 alt="AI Content Creation"
                 width={1200}
                 height={600}
                 className="mx-auto rounded-xl shadow-2xl"
-                data-ai-hint="abstract technology"
               />
             </div>
             <div className="mt-8">
