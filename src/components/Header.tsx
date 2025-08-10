@@ -10,9 +10,10 @@ export function Header() {
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <Image
               src="https://umwvwdiphmjchbwagtlc.supabase.co/storage/v1/object/public/site-logos/ContentPilot%20AI%20(1)%20(1).png"
-              width={40}
-              height={40}
+              width={64}
+              height={64}
               alt="ContentPilot AI Logo"
+              className="h-16 w-auto"
             />
           </Link>
         </div>
