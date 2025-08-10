@@ -9,6 +9,7 @@ import {
   UploadCloud,
 } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 const howItWorksSteps = [
   {
@@ -95,6 +96,16 @@ export default function Home() {
             <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed mt-6">
               ContentPilot AI helps you create and schedule a week of engaging social media content in minutes, not hours. Reclaim your time and elevate your brand presence effortlessly.
             </p>
+             <div className="mt-8">
+               <Image
+                src="https://placehold.co/1200x600.png"
+                alt="AI Content Creation"
+                width={1200}
+                height={600}
+                className="mx-auto rounded-xl shadow-2xl"
+                data-ai-hint="abstract technology"
+              />
+            </div>
             <div className="mt-8">
               <Link href="/pricing">
                 <Button size="lg">Choose Your Plan</Button>
