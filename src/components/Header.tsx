@@ -14,7 +14,6 @@ export function Header() {
               height={32}
               alt="ContentPilot AI Logo"
             />
-            <span className="font-bold">ContentPilot AI</span>
           </Link>
         </div>
         <nav className="hidden md:flex items-center gap-6 text-sm">
