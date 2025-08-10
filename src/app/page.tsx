@@ -88,23 +88,22 @@ export default function Home() {
     <div className="flex flex-col min-h-screen">
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="w-full py-20 md:py-32 lg:py-40 bg-background">
-          <div className="container px-4 md:px-6 text-center">
-            <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl/none text-foreground font-headline">
+        <section className="relative w-full h-[60vh] flex items-center justify-center text-white">
+          <Image
+            src="https://umwvwdiphmjchbwagtlc.supabase.co/storage/v1/object/public/site-logos/AI%20Content%20Creation%20in%20Neon%20Swirls.png"
+            alt="AI Content Creation"
+            layout="fill"
+            objectFit="cover"
+            className="absolute inset-0 z-0"
+          />
+          <div className="absolute inset-0 bg-black/60 z-10" />
+          <div className="relative z-20 container px-4 md:px-6 text-center">
+            <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl/none font-headline">
               Your AI Co-Pilot for Social Media Content
             </h1>
-            <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed mt-6">
+            <p className="mx-auto max-w-[700px] text-gray-200 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed mt-6">
               ContentPilot AI helps you create and schedule a week of engaging social media content in minutes, not hours. Reclaim your time and elevate your brand presence effortlessly.
             </p>
-             <div className="mt-8">
-               <Image
-                src="https://umwvwdiphmjchbwagtlc.supabase.co/storage/v1/object/public/site-logos/AI%20Content%20Creation%20in%20Neon%20Swirls.png"
-                alt="AI Content Creation"
-                width={1200}
-                height={600}
-                className="mx-auto rounded-xl shadow-2xl"
-              />
-            </div>
             <div className="mt-8">
               <Link href="/pricing">
                 <Button size="lg">Choose Your Plan</Button>
