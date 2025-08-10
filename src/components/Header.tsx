@@ -10,15 +10,15 @@ export function Header() {
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <Image
               src="https://umwvwdiphmjchbwagtlc.supabase.co/storage/v1/object/public/site-logos/ContentPilot%20AI%20(1)%20(1).png"
-              width={64}
-              height={64}
+              width={256}
+              height={256}
               alt="ContentPilot AI Logo"
               className="h-16 w-auto"
             />
           </Link>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-4">
-           <nav className="hidden md:flex items-center gap-6 text-sm">
+           <nav className="flex items-center gap-6 text-sm">
             <Link
               href="/#features"
               className="text-muted-foreground transition-colors hover:text-foreground"
