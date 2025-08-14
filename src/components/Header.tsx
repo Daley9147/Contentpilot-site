@@ -1,6 +1,10 @@
+'use client'; // Add this line as it will be a client component
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
+import { Sheet, SheetContent, SheetTrigger, SheetTitle } from '@/components/ui/sheet';
+import { Menu } from 'lucide-react';
 
 export function Header() {
   return (
@@ -17,8 +21,9 @@ export function Header() {
             />
           </Link>
         </div>
-        <div className="flex flex-1 items-center justify-end space-x-4">
-           <nav className="flex items-center gap-6 text-sm">
+        {/* Desktop Navigation */}
+        <div className="flex flex-1 items-center justify-end space-x-4 max-md:hidden">
+          <nav className="flex items-center gap-6 text-sm">
             <Link
               href="/#features"
               className="text-muted-foreground transition-colors hover:text-foreground"
@@ -40,6 +45,34 @@ export function Header() {
               <Button>Sign Up</Button>
             </Link>
           </div>
+        </div>
+        {/* Mobile Navigation */}
+        <div className="md:hidden flex flex-1 justify-end">
+          <Sheet>
+            <SheetTrigger asChild>
+              <Button variant="ghost" size="icon">
+                <Menu className="h-6 w-6" />
+                <span className="sr-only">Toggle navigation menu</span>
+              </Button>
+            </SheetTrigger>
+            <SheetContent side="right">
+              <SheetTitle className="sr-only">Mobile Navigation</SheetTitle>
+              <div className="flex flex-col gap-4 py-6">
+                <Link href="/#features" className="text-lg font-medium">
+                  Features
+                </Link>
+                <Link href="/pricing" className="text-lg font-medium">
+                  Pricing
+                </Link>
+                <Link href="/login">
+                  <Button variant="ghost" className="w-full">Login</Button>
+                </Link>
+                <Link href="/signup">
+                  <Button className="w-full">Sign Up</Button>
+                </Link>
+              </div>
+            </SheetContent>
+          </Sheet>
         </div>
       </div>
     </header>
